@@ -1,31 +1,45 @@
-[![Luiz Castilho · Full-stack engineering and applied AI](https://raw.githubusercontent.com/Luizu/lcastilho.com/main/apps/web/public/brand/github-social-preview.png)](https://www.lcastilho.com/pt-br)
+<img src="images/terminal-profile.svg" width="760" alt="Luiz Castilho (Duds), Senior Full Stack Engineer in Vila Velha, Brazil. Production highlights: 349,000 orders unified, dispatch reduced from 3 steps to 1, and point-of-sale printing latency cut from 155 to 39 milliseconds." />
 
-# Luiz Castilho
+**[↗ Portfolio](https://www.lcastilho.com/pt-br) · [↗ LinkedIn](https://www.linkedin.com/in/luiz-castilho/) · [✉ Email](mailto:contato@lcastilho.com)**
 
-**Senior Full Stack Engineer · TypeScript, Node.js, React & Applied AI**
+### 👋 Hey, I’m Luiz. You can call me Duds.
 
-I build commerce systems that are easier to operate: shipping rules the ops team can change without a deploy, checkout flows that handle retries safely, and AI features with a budget and a fallback.
+I work across the UI, APIs, and everything in between. One of my favorite things to ship: tools that let the ops team change freight rules without waiting for an engineering deploy. I’ve also led a team of four engineers, worked with teams outside Brazil, and built AI features with per-tenant cost limits and a fallback when the model can’t help.
 
-[Portfolio & case studies](https://www.lcastilho.com/pt-br) · [LinkedIn](https://www.linkedin.com/in/luiz-castilho/)  
-Vila Velha, Brazil (UTC−3) · Open to remote roles
+### 🧰 What’s on my workbench
 
-## 01 / Field notes from production
+<p>
+  <img src="images/ts.svg" width="32" height="32" alt="TypeScript" title="TypeScript" />
+  <img src="images/nodejs.svg" width="32" height="32" alt="Node.js" title="Node.js" />
+  <img src="images/react.svg" width="32" height="32" alt="React" title="React" />
+  <img src="images/next.svg" width="32" height="32" alt="Next.js" title="Next.js" />
+  <img src="images/postgresql.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="images/mongodb.svg" width="32" height="32" alt="MongoDB" title="MongoDB" />
+  <img src="images/prisma.svg" width="32" height="32" alt="Prisma" title="Prisma" />
+  <img src="images/docker.svg" width="32" height="32" alt="Docker" title="Docker" />
+  <img src="images/aws.svg" width="32" height="32" alt="AWS" title="AWS" />
+</p>
 
-| In production | What changed |
-| :--- | :--- |
-| **349,000 orders** | Brought in-store orders into the same history as online purchases. |
-| **3 → 1 steps** | Turned a three-step manual dispatch process into one action with webhook tracking. |
-| **155 → 39 ms** | Cut point-of-sale printing latency. |
+**Web &amp; APIs:** TypeScript, Node.js, NestJS, Fastify, React, Next.js  
+**Data &amp; infrastructure:** PostgreSQL, Redis, RabbitMQ, Kafka, Docker, AWS
 
-**How I design for failure.** A payment retry should not charge twice. A model response must pass validation, stay within the tenant’s budget, and have a fallback that works without the model.
+### 📂 Open the hood
 
-## 02 / Under the hood
+**[lcastilho.com](https://github.com/Luizu/lcastilho.com)** is my bilingual portfolio and the codebase behind it. It runs locally without API keys if you want to poke around.
 
-**[lcastilho.com](https://github.com/Luizu/lcastilho.com)** is my public workbench: a bilingual Next.js and TypeScript monorepo with typed MDX, shared design tokens, and Playwright tests. I wanted anyone to be able to clone it and run it without API keys, so the external services have local adapters.
+<details>
+<summary><strong>🔎 Two decisions from production</strong></summary>
 
-```bash
-pnpm install
-pnpm dev
+- **Commerce:** Operations can upload freight tables and publish changes without a deploy. Dispatch went from three manual steps to one action with webhook tracking.
+- **Applied AI:** Model output passes through validation, usage is capped per tenant, and there’s a fallback when the model can’t return something usable.
+
+</details>
+
+### 🎮 Outside the day job
+
+```ts
+const duds = {
+  offTheClock: ["games", "music", "anime", "football"],
+  learning: ["Unreal Engine", "C++"],
+};
 ```
-
-[Browse the source and setup instructions →](https://github.com/Luizu/lcastilho.com#local-development-zero-config)
