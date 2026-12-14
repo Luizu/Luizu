@@ -13,11 +13,9 @@ I work across the UI, APIs, and everything in between. One of my favorite things
   <img src="images/nodejs.svg" width="32" height="32" alt="Node.js" title="Node.js" />
   <img src="images/react.svg" width="32" height="32" alt="React" title="React" />
   <img src="images/next.svg" width="32" height="32" alt="Next.js" title="Next.js" />
-  <img src="images/postgresql.svg" width="32" height="32" alt="PostgreSQL" title="PostgreSQL" />
-  <img src="images/mongodb.svg" width="32" height="32" alt="MongoDB" title="MongoDB" />
+  <img src="images/rn.svg" width="32" height="32" alt="React Native" title="React Native" />
+  <img src="images/electron.svg" width="32" height="32" alt="Electron" title="Electron" />
   <img src="images/prisma.svg" width="32" height="32" alt="Prisma" title="Prisma" />
-  <img src="images/docker.svg" width="32" height="32" alt="Docker" title="Docker" />
-  <img src="images/aws.svg" width="32" height="32" alt="AWS" title="AWS" />
 </p>
 
 **Web &amp; APIs:** TypeScript, Node.js, NestJS, Fastify, React, Next.js  
