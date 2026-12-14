@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" role="img" aria-labelledby="title desc">
+<title id="title">Luiz Castilho's terminal</title>
+<desc id="desc">A terminal-style introduction for Luiz Castilho, senior full-stack engineer from Vila Velha, Brazil. Three production highlights: 349,000 unified orders, dispatch reduced from three steps to one, and POS printing latency down from 155 to 39 milliseconds.</desc>
+<rect x="1" y="1" width="758" height="288" rx="14" fill="#111317" stroke="#434852" stroke-width="2"/>
+<path d="M15 2h730a13 13 0 0 1 13 13v29H2V15A13 13 0 0 1 15 2Z" fill="#1B1F26"/>
+<path d="M2 44h756M28 160h704" fill="none" stroke="#353B44"/>
+<rect x="18" y="13" width="26" height="20" rx="4" fill="#F1AA61"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<text x="31" y="27" fill="#111317" font-size="11" font-weight="700" text-anchor="middle">LC</text>
+<text x="54" y="27" fill="#D0D4DC" font-size="13">luizu@vila-velha:~</text>
+<text x="729" y="27" fill="#A8B0BD" font-size="12" text-anchor="end">BR / UTC−3</text>
+<text x="28" y="76" fill="#F1AA61" font-size="16">$ whoami</text>
+<text x="28" y="115" fill="#F6F3ED" font-size="34" font-weight="700" font-family="system-ui, sans-serif">Luiz Castilho <tspan fill="#A8B0BD" font-size="20" font-weight="500">/ Duds</tspan></text>
+<text x="28" y="141" fill="#CDD2DC" font-size="16">Senior Full Stack Engineer · Applied AI</text>
+<text x="28" y="191" fill="#F1AA61" font-size="16">$ cat production.log</text>
+<g font-size="15">
+<text x="28" y="217" fill="#F6F3ED" font-weight="700">349,000</text><text x="174" y="217" fill="#CBD0D9">in-store orders added to online history</text>
+<text x="28" y="243" fill="#F6F3ED" font-weight="700">3 → 1</text><text x="174" y="243" fill="#CBD0D9">steps to dispatch an order</text>
+<text x="28" y="269" fill="#F6F3ED" font-weight="700">155 → 39 ms</text><text x="174" y="269" fill="#CBD0D9">point-of-sale printing latency</text>
+</g></g>
+</svg>
