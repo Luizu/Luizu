@@ -9,7 +9,6 @@ I build full-stack products with TypeScript, Node.js, React, and PostgreSQL. My 
 ## Start here
 
 - **[Portfolio source](https://github.com/Luizu/lcastilho.com):** A bilingual Next.js monorepo with a typed content pipeline and a local development setup that runs without external credentials.
-- **[NestJS API starter](https://github.com/Luizu/NestJs-Boilerplate):** A REST API starter with PostgreSQL, Prisma, JWT authentication, and Docker.
 
 ## Selected production work
 
